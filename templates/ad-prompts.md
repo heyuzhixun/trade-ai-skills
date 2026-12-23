@@ -5,7 +5,7 @@
 英文版：[camera move + speed] + [subject action] + [real location, vivid color] + [lighting] + [photorealistic, real people] + [natural sound only, no music, no text]
 
 ## 铁律
-- 一个镜头只用一种运镜，运镜写在提示词最前面，加速度词（slow/gentle/steady）；慢 = 贵
+- 可以多种运镜组合做一条视频：按顺序写清每段运镜+时长+衔接（如航拍下降→跟随人物→环绕→慢拉远定格），每段加速度词（slow/gentle/steady）；慢 = 贵
 - 一镜到底要有引导线：镜头跟着人/手/门/街景走，不是原地不动
 - 真人真景、颜色鲜艳、漂亮外景+漂亮人物；留负空间给文字模板
 - 画面不要文字字幕（后期加文字模板），对白字幕按客户要求
