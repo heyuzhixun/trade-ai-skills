@@ -1,0 +1,40 @@
+# 广告视频提示词与拍摄手法收藏库
+
+## 万能公式
+主体 + 场景 + 起始景别 + 运镜轨迹 + 速度 + 结束画面 + 光影/真实感约束 + 音效（不要背景音乐时写明只要自然音效）
+英文版：[camera move + speed] + [subject action] + [real location, vivid color] + [lighting] + [photorealistic, real people] + [natural sound only, no music, no text]
+
+## 铁律
+- 一个镜头只用一种运镜，运镜写在提示词最前面，加速度词（slow/gentle/steady）；慢 = 贵
+- 一镜到底要有引导线：镜头跟着人/手/门/街景走，不是原地不动
+- 真人真景、颜色鲜艳、漂亮外景+漂亮人物；留负空间给文字模板
+- 画面不要文字字幕（后期加文字模板），对白字幕按客户要求
+
+## 运镜速查
+| 手法 | 英文 | 用途 |
+|---|---|---|
+| 慢推 | slow push-in / dolly in | 强化主体、情绪递进 |
+| 拉远 | slow pull-out / dolly out | 揭示环境、宏大感 |
+| 环绕 | slow orbit 90-180° | 产品/人物英雄登场 |
+| 跟随 | tracking / follow shot | 一镜到底、沉浸感 |
+| 横移 | lateral tracking, foreground passing | 空间视差、高级感 |
+| 升降 | crane up/down, aerial descending | 开场、房产/风景 |
+| 穿越 | fly through doorway | 一镜到底进室内 |
+| 微距滑移 | macro slide | 产品质感细节 |
+| 手持 | handheld | 真实感/UGC |
+| 定镜 | static locked-off | 结尾定格/标题卡 |
+
+## 按广告类型选运镜
+- 产品广告：微距滑移开场 → 慢环绕 → 定镜产品全景
+- 旅游/风景：航拍下降 → 跟随人物 → 黄昏慢拉远
+- 餐厅/咖啡馆：微距特写 → 云台穿行店内 → 俯拍全桌
+- 人物品牌：中景慢推 → 环绕 → 定镜微笑
+- 房产：航拍下降 → 一镜到底穿行 → 慢拉远
+
+## 可直接套的提示词（换主体即可）
+1. 海边人物：Slow tracking shot following a smiling couple walking barefoot on a white sand beach at golden hour, turquoise sea, palm trees, vivid colors, photorealistic real people, natural sound of waves only, no music, no text.
+2. 咖啡馆人物：Slow orbit around a young woman smiling with a coffee cup by a sunlit cafe window, green plants and city street behind, vivid warm colors, photorealistic, cafe ambience sound only, no music, no text.
+3. 产品揭示：Macro close-up emerging from soft light, camera slowly pushes in, shallow depth of field, dust motes in light beam, premium commercial finish, vivid color, no text.
+4. 一镜到底进店：One continuous shot, camera follows the owner opening the shop in morning sun, walks inside past shelves, slow push-in on hands arranging products, documentary realism, natural sound only.
+5. 风景航拍：Aerial drone gliding forward along a vivid coastline at sunrise, gentle tilt down onto waves, cinematic travel film, wind sound only, no music, no text.
+6. 运动品牌：Low-angle tracking shot, runner sprinting through sunlit street, slow motion splashes, vivid colors, high contrast sports commercial, natural sound only.
