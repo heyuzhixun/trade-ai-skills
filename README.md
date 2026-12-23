@@ -24,7 +24,7 @@
 | [询盘跟进助手](skills/inquiry-follow-up/SKILL.md) 🆕 | 客户不回时怎么跟 | 跟进节奏、话术框架 |
 | [买家筛选清单](skills/buyer-screening/SKILL.md) 🆕 | 5 分钟分清真假买家 | 红旗清单、打分表 |
 | [Facebook 广告钩子](skills/facebook-ad-hooks/SKILL.md) 🆕 | 前 3 秒留住人 | 钩子类型、标题示例 |
-| [外贸独立站目录站](skills/catalog-site-builder/SKILL.md) 🆕⭐ | 买家自助看产品、WhatsApp 询盘 | 模板 ¥499 / 代建 ¥1,999 起 |
+| [外贸独立站目录站](skills/catalog-site-builder/SKILL.md) 🆕⭐ | 买家自助看产品、WhatsApp 询盘 | 模板 ¥299 / 代建 ¥999 起 |
 
 ## 先看效果（虚构示例）
 
