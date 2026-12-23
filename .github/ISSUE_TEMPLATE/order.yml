@@ -1,0 +1,41 @@
+name: 独立站下单 / 咨询
+description: 建独立站、买技能，先填这个，我们尽快回复
+title: "[咨询] "
+labels: ["order"]
+body:
+  - type: dropdown
+    id: product
+    attributes:
+      label: 你想要哪个？
+      options:
+        - 独立站代建-入门版 ¥999
+        - 独立站代建-标准版 ¥1,999
+        - 独立站代建-进阶版 ¥2,999
+        - 小商品商城版 ¥2,999
+        - 模板自建版 ¥299
+        - 技能包（开发信/背调/文案）
+        - 还没想好，先咨询
+    validations:
+      required: true
+  - type: input
+    id: business
+    attributes:
+      label: 你卖什么？卖给哪些国家？
+      placeholder: 例：二手挖机，卖非洲；或：手机壳，卖欧美
+    validations:
+      required: true
+  - type: input
+    id: products
+    attributes:
+      label: 大概多少个产品？照片准备好了吗？
+      placeholder: 例：40个产品，照片都有
+  - type: input
+    id: contact
+    attributes:
+      label: 怎么联系你？（微信/WhatsApp/邮箱，选一个你方便的）
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 其他想说的
