@@ -14,7 +14,7 @@
 
 这套技能就是冲着这四个问题做的。
 
-## 技能一览（7 个）
+## 技能一览（8 个）
 
 | 技能 | 解决什么 | 免费版能看到 |
 |---|---|---|
@@ -25,6 +25,7 @@
 | [买家筛选清单](skills/buyer-screening/SKILL.md) 🆕 | 5 分钟分清真假买家 | 红旗清单、打分表 |
 | [Facebook 广告钩子](skills/facebook-ad-hooks/SKILL.md) 🆕 | 前 3 秒留住人 | 钩子类型、标题示例 |
 | [外贸独立站目录站](skills/catalog-site-builder/SKILL.md) 🆕⭐ | 买家自助看产品、WhatsApp 询盘 | 模板 ¥299 / 代建 ¥999 起 |
+| [USDT 资金流向分析](skills/usdt-fund-flow-analysis/SKILL.md) 🆕 | 被骗后整理资金去向、付款前筛对手方 | 追踪框架、三栏证据法 |
 
 ## 代做服务（接单中）
 
