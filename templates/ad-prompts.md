@@ -38,3 +38,13 @@
 4. 一镜到底进店：One continuous shot, camera follows the owner opening the shop in morning sun, walks inside past shelves, slow push-in on hands arranging products, documentary realism, natural sound only.
 5. 风景航拍：Aerial drone gliding forward along a vivid coastline at sunrise, gentle tilt down onto waves, cinematic travel film, wind sound only, no music, no text.
 6. 运动品牌：Low-angle tracking shot, runner sprinting through sunlit street, slow motion splashes, vivid colors, high contrast sports commercial, natural sound only.
+
+## 专业拍摄手法进阶（2026-12-22 研究）
+- 镜头语言：35mm广角交代环境、50mm自然、85mm特写虚化背景显高级；浅景深=高级感三件套之一（浅景深+明确运镜+有意光线）。
+- 光线：黄金时刻逆光、伦勃朗光（侧45度三角光）、轮廓光勾边、高调光（明亮无影=商业广告感）、霓虹/科技蓝光。
+- 角度心理学：低角度=权威强大、高角度=弱小、平视=亲切可信。
+- 构图：主体第一、留白给文字标题、前景遮挡制造纵深（门框/树叶/人群虚影前过）。
+- 每镜五要素：主体锚点+一个克制动作+一条运镜路径+一个环境响应（布料/水汽/光影）+明确结束画面（停在能放标题/产品的位置）。
+- 运镜配目的：推近=高级产品登场、半环绕=展示形态材质、横移跟拍=速度活力、升降拉远=展示规模、微手持跟随=真人态度真实感、焦点转移=注意力交接、希区柯克变焦=震撼顿悟。
+- 色彩：青橙调统一系列感；颜色鲜艳但肤色真实；胶片颗粒/变形宽银幕光晕增加电影感，勿过度。
+- 节奏：慢=贵、快=活力；一条片情绪曲线：开场抓眼→中段展示→结尾定格品牌。
